@@ -20,4 +20,10 @@ You can install the module or just run:
 
 `sudo insmod snd-usb-hiface.ko`
 
+## Mainline status
 
+The `snd-usb-asyncaudio` driver has been merged in the mainline linux kernel since version 3.11 with the name `snd-usb-hiface`.
+
+For kernels >= 3.11 just use the mainline driver and report issues to the alsa-devel mailing list.
+
+This repository will be kept on-line in case someone needed the driver on older kernels, and to document the out of tree development history.
