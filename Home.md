@@ -18,6 +18,6 @@ In order to build the driver you need to install your kernel-headers, the build-
 
 You can install the module or just run:
 
-`sudo insmod snd-usb-asyncaudio.ko`
+`sudo insmod snd-usb-hiface.ko`
 
 
